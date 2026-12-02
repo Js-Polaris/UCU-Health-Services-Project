@@ -245,3 +245,5 @@ Rules:
   below its medicine's reorder level.
 - **Window closes with a Tkinter error** — check for a variable named
   `self._name` in a View and rename it with a `_var` suffix.
+
+=======

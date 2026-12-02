@@ -29,7 +29,12 @@ class Medicine(ABC):
     def _validate_code(code):
         if not isinstance(code, str) or not code.strip():
             raise ValidationError("Medicine code is required")
-        return code.strip().upper()
+        code = code.strip().upper()
+        if not code.startswith("MED"):
+            raise ValidationError("Medicine code must start with 'MED'")
+        if len(code) > 8:
+            raise ValidationError("Medicine code must be at most 8 characters")
+        return code
 
     @staticmethod
     def _to_whole_number(value):
