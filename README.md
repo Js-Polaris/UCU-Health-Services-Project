@@ -1,7 +1,3 @@
-<<<<<<< Updated upstream
-# UCU-Health-Services-Project
-Multibranch campus pharmacy inventory, dispensing and reporting system. 
-=======
 # UCU Health Services — Campus Pharmacy System
 
 A small desktop application for a fictional multi-branch campus pharmacy. It
@@ -249,5 +245,5 @@ Rules:
   below its medicine's reorder level.
 - **Window closes with a Tkinter error** — check for a variable named
   `self._name` in a View and rename it with a `_var` suffix.
- 
->>>>>>> Stashed changes
+
+=======
