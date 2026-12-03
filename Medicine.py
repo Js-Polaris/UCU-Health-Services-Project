@@ -30,10 +30,6 @@ class Medicine(ABC):
         if not isinstance(code, str) or not code.strip():
             raise ValidationError("Medicine code is required")
         code = code.strip().upper()
-        if not code.startswith("MED"):
-            raise ValidationError("Medicine code must start with 'MED'")
-        if len(code) > 8:
-            raise ValidationError("Medicine code must be at most 8 characters")
         return code
 
     @staticmethod
